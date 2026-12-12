@@ -1,7 +1,7 @@
 # Club cybersecurite
 
 
-Bienvenue dans le depot du clib cybersecurite.
+Bienvenue au club des passionnes du numerique.
 
 ## Objectif
 Apprendre a collaborer avec Git et GitHub.
